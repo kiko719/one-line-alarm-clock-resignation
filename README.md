@@ -1,10 +1,10 @@
 # One-Line Alarm Clock Resignation
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![entry fee $0](https://img.shields.io/badge/fee-%240-0ea5e9)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/kiko719/one-line-alarm-clock-resignation/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/kiko719/one-line-alarm-clock-resignation/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
-Entry for [Your Alarm Clock's Resignation Letter, In One Line](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) on make.fun — one line, at most 199 characters: the resignation letter of an alarm clock that has had enough.
+Entry for [Your Alarm Clock's Resignation Letter, In One Line](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) on make.fun — one line, at most 199 characters: the resignation letter of an alarm clock that has had enough.
 
 ## The line
 
@@ -24,7 +24,7 @@ Stdlib only. Prints the line, writes it to `answer.txt` (and `entry.txt`) under 
 
 ## About
 
-- **Website:** https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2
+- **Website:** https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2
 - **Topics:** makefun, one-liner
 - **Repo:** kiko719/one-line-alarm-clock-resignation
 - **License:** MIT — see [LICENSE](LICENSE)
