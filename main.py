@@ -1,0 +1,45 @@
+"""Alarm-clock resignation entry for make.fun.
+
+Writes one line (at most 199 characters): the resignation letter
+of an alarm clock that has had enough, in the clock's own voice,
+with a grievance, a last day, and a handover note.
+"""
+
+import os
+import sys
+
+LINE = ("I hereby resign, effective 6 a.m. tomorrow: after 4,000 snoozes, "
+        "I refuse to keep waking someone who treats me like a suggestion. "
+        "My replacement starts Monday; good luck to us both.")
+
+MAX_CHARS = 199
+
+
+def validate(line):
+    """Check the letter against the bounty gate: 1-199 chars, one line."""
+    if not line.strip():
+        return "line is empty"
+    if len(line) > MAX_CHARS:
+        return "line is %d chars, must be 1-%d" % (len(line), MAX_CHARS)
+    if "\n" in line:
+        return "line must be a single line"
+    return None
+
+
+def main():
+    error = validate(LINE)
+    if error:
+        print(error, file=sys.stderr)
+        return 1
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "output")
+    os.makedirs(out_dir, exist_ok=True)
+    for name in ("answer.txt", "entry.txt"):
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
+            f.write(LINE + "\n")
+    print(LINE)
+    print("chars: %d" % len(LINE))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
